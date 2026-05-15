@@ -1,0 +1,23 @@
+# ShopOS — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# GUI framework (modern-looking Tkinter wrapper)
+customtkinter==5.2.2
+
+# Database ORM (sits on top of SQLite, handles all SQL for us)
+sqlalchemy==2.0.30
+
+# PDF bill generation
+reportlab==4.2.0
+
+# Excel export (.xlsx files for accountant)
+openpyxl==3.1.2
+
+# Charts and graphs (embedded in the app window)
+matplotlib==3.9.0
+
+# Pillow — image handling (for shop logo on bills and in UI)
+Pillow==10.3.0
+
+# For packaging into .exe later (only needed on dev machine)
+pyinstaller==6.6.0
